@@ -1,0 +1,12 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --header-height: 72px;
+}
+
+/* Utility for sticky header spacer */
+.header-spacer {
+  height: var(--header-height);
+}
